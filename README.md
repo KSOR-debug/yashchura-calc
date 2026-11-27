@@ -10,6 +10,16 @@
 | 1.2 | Портативная (Portable) | [Скачать YashchuraCalc_Portable_v1.2.zip](https://github.com/KSOR-debug/yashchura-calc/releases/download/v1.2/YashchuraCalc_Portable_v1.2.zip) |
 | Все файлы | Страница релиза | [Перейти к релизу v1.2](https://github.com/KSOR-debug/yashchura-calc/releases/tag/v1.2) |
 
+## 📸 Скриншоты
+
+| Первый запуск | Импорт таблиц — результат 1 |
+| :---: | :---: |
+| ![Первый запуск](screenshots/first-launch.PNG) | ![Импорт таблиц 1](screenshots/import-tables-result-1.png) |
+
+| Импорт таблиц — результат 2 | Поиск по сокращённым словам |
+| :---: | :---: |
+| ![Импорт таблиц 2](screenshots/import-tables-result-2.png) | ![Поиск по сокращениям](screenshots/search-short-words.PNG) |
+
 ## 📘 Как начать работу
 
 1. Скачайте и запустите программу.
