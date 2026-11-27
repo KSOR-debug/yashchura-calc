@@ -1,0 +1,55 @@
+name: 🐞 Сообщить о проблеме
+description: Ошибка в расчётах, сбой программы или неверный норматив
+title: "[Проблема]: "
+labels: ["bug"]
+body:
+  - type: checkboxes
+    id: search
+    attributes:
+      label: Проверка
+      description: Поиск по существующим Issues
+      options:
+        - label: Я проверил(а), что такой проблемы ещё нет
+          required: true
+
+  - type: dropdown
+    id: version
+    attributes:
+      label: Версия программы
+      options:
+        - 1.2 (Setup)
+        - 1.2 (Portable)
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Что делали (по шагам)
+      placeholder: |
+        1. Запустил(а) программу
+        2. Выбрал(а) PDF справочника
+        3. Нажал(а) «Рассчитать»
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Ожидалось и что получилось
+      description: Например «ожидал 8,4 нормо-часа, получил 0,0»
+    validations:
+      required: true
+
+  - type: input
+    id: equipment
+    attributes:
+      label: Тип и марка оборудования
+      placeholder: например, ПМЛ-6260
+
+  - type: textarea
+    id: source
+    attributes:
+      label: Норматив в справочнике
+      description: Страница, таблица, строка — если проблема в расхождении со справочником
+      placeholder: стр. 142, табл. 5.3, поз. 12
