@@ -7,7 +7,7 @@ body:
     id: search
     attributes:
       label: Проверка
-      description: Поиск по существующим Issues
+      description: Перед отправкой поищите похожие Issues
       options:
         - label: Я проверил(а), что такой проблемы ещё нет
           required: true
@@ -21,6 +21,34 @@ body:
         - 1.2 (Portable)
     validations:
       required: true
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: Тип проблемы
+      options:
+        - Неверный расчёт / норматив не сходится
+        - Ошибка при обработке PDF
+        - Программа не запускается или вылетает
+        - Проблема с интерфейсом
+        - Другое
+    validations:
+      required: true
+
+  - type: input
+    id: equipment
+    attributes:
+      label: Тип и марка оборудования
+      placeholder: например, ПМЛ-6260
+    validations:
+      required: true
+
+  - type: textarea
+    id: source
+    attributes:
+      label: Норматив в справочнике
+      description: Страница, таблица, строка — если проблема в расхождении со справочником
+      placeholder: стр. 142, табл. 5.3, поз. 12
 
   - type: textarea
     id: steps
@@ -41,15 +69,8 @@ body:
     validations:
       required: true
 
-  - type: input
-    id: equipment
-    attributes:
-      label: Тип и марка оборудования
-      placeholder: например, ПМЛ-6260
-
   - type: textarea
-    id: source
+    id: files
     attributes:
-      label: Норматив в справочнике
-      description: Страница, таблица, строка — если проблема в расхождении со справочником
-      placeholder: стр. 142, табл. 5.3, поз. 12
+      label: Скриншоты и логи
+      description: Перетащите картинки прямо в это поле
