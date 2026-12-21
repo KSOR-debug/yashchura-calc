@@ -4,12 +4,13 @@
 
 ## 🚀 Скачать
 
-| Версия | Тип | Ссылка |
+| Файл | Тип | Ссылка |
 | :--- | :--- | :--- |
-| 1.2.1 | Портативная (Portable) | [Скачать YashchuraCalc_Portable_v1.2.1.zip](https://github.com/KSOR-debug/yashchura-calc/releases/download/v1.2.1/YashchuraCalc_Portable_v1.2.1.zip) |
+| YashchuraCalc_Portable_v1.2.1.exe | Портативная (Portable) | [Скачать exe](https://github.com/KSOR-debug/yashchura-calc/releases/download/v1.2.1/YashchuraCalc_Portable_v1.2.1.exe) |
+| YashchuraCalc_Portable_v1.2.1.zip | Портативная в архиве | [Скачать zip](https://github.com/KSOR-debug/yashchura-calc/releases/download/v1.2.1/YashchuraCalc_Portable_v1.2.1.zip) |
 | Все версии | Страница релизов | [Перейти к релизам](https://github.com/KSOR-debug/yashchura-calc/releases) |
 
-Установка не требуется: распакуйте архив в любую папку и запустите `Расчёт трудоёмкости 1.2.1.exe`. Рантайм .NET встроен в файл — устанавливать ничего не нужно. Все данные (кэш и настройки) хранятся рядом с exe, программу можно переносить вместе с папкой на другой диск или компьютер.
+Установка не требуется: распакуйте архив в любую папку и запустите `YashchuraCalc_Portable_v1.2.1.exe`. Рантайм .NET встроен в файл — устанавливать ничего не нужно. Все данные (кэш и настройки) хранятся рядом с exe, программу можно переносить вместе с папкой на другой диск или компьютер.
 
 ## 🆕 Что нового в 1.2.1
 
